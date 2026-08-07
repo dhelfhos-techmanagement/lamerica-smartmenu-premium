@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L'America Servizio Espresso — Menú</title>
+<meta name="description" content="Menú digital de L'America Servizio Espresso. Lasañas, pizzas y arroces. Pide por WhatsApp.">
+<meta name="theme-color" content="#0d0b08">
+<link rel="preload" as="image" href="assets/webp/hero.webp" fetchpriority="high">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#hero">Saltar al contenido</a>
+
+<main id="menu">
+
+  <!-- HERO: logo, marca, eslogan — a todo el ancho del celular -->
+  <section class="block block--hero" id="hero" aria-label="Inicio">
+    <img class="block-img" src="assets/webp/hero.webp" alt="L'America Servizio Espresso — El mejor sabor, donde quieras" width="341" height="566" loading="eager" fetchpriority="high">
+    <div class="overlay">
+      <a class="hit" href="https://wa.me/573136425433?text=Hola%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener"
+         style="left:2.933%; top:80.392%; width:85.043%; height:19.435%;"
+         aria-label="Escribir por WhatsApp para pedir"></a>
+    </div>
+  </section>
+
+  <!-- ICONOS DE SECCIÓN -->
+  <nav class="icon-nav" aria-label="Secciones del menú">
+    <button type="button" class="icon-btn" data-target="hero" aria-label="Volver al inicio">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.2 2.5 11h2.3v9.3h5.4v-6.1h3.6v6.1h5.4V11h2.3z"/></svg>
+      <span>Inicio</span>
+    </button>
+    <button type="button" class="icon-btn" data-target="lasanas" aria-label="Ir a Lasañas">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h16v3.5H4zm0 5.5h16V13H4zm0 5.5h16v3.5H4z" opacity=".55"/><path fill="currentColor" d="M4 4h16v2H4zm0 5.5h16v2H4zm0 5.5h16v2H4z"/></svg>
+      <span>Lasañas</span>
+    </button>
+    <button type="button" class="icon-btn" data-target="pizzas" aria-label="Ir a Pizzas">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 2 20h20L12 2zm0 5 5.6 10.5H6.4L12 7z"/><circle cx="12" cy="13" r="1.1" fill="currentColor"/><circle cx="9.8" cy="16.2" r="1" fill="currentColor"/><circle cx="14.3" cy="16" r="1" fill="currentColor"/></svg>
+      <span>Pizzas</span>
+    </button>
+    <button type="button" class="icon-btn" data-target="arroces" aria-label="Ir a Arroces">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 11h16a8 8 0 0 1-16 0z"/><path fill="currentColor" d="M3 9.5h18v1.8H3z"/></svg>
+      <span>Arroces</span>
+    </button>
+  </nav>
+
+  <!-- LASAÑAS -->
+  <section class="block" id="lasanas" aria-label="Lasañas">
+    <img class="block-img" src="assets/webp/lasanas.webp" alt="Lasañas: Berenjena, de Pollo, Boloñesa" width="683" height="470" loading="lazy">
+  </section>
+
+  <!-- PIZZAS -->
+  <section class="block" id="pizzas" aria-label="Pizzas">
+    <img class="block-img" src="assets/webp/pizzas.webp" alt="Pizzas: Solo Queso, Margarita, Napolitana, Jamón Artesanal, Hawaiana, Pepperoni, Pollo con Champiñones, al Pastor, Mediterránea, Carpaccio, Di Blue, Sweet Pepper Cheese" width="683" height="980" loading="lazy">
+  </section>
+
+  <!-- ARROCES -->
+  <section class="block" id="arroces" aria-label="Arroces">
+    <img class="block-img" src="assets/webp/arroces.webp" alt="Arroces: de Pollo, Cantone, Costeño" width="341" height="884" loading="lazy">
+  </section>
+
+  <!-- FOOTER -->
+  <section class="block" aria-label="Información de servicio">
+    <img class="block-img" src="assets/webp/footer.webp" alt="Servicio Express, Haz tu pedido por WhatsApp, Cobertura" width="1024" height="86" loading="lazy">
+  </section>
+
+</main>
+
+<!-- BOTÓN FLOTANTE DE WHATSAPP -->
+<a class="fab" href="https://wa.me/573136425433?text=Hola%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener" aria-label="Pedir por WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.001 3C9.383 3 4 8.383 4 15.001c0 2.386.7 4.61 1.902 6.478L4 29l7.694-1.87A11.94 11.94 0 0 0 16 27c6.618 0 12-5.383 12-12.001C28 8.383 22.618 3 16.001 3zm6.997 16.99c-.297.834-1.47 1.53-2.404 1.73-.64.136-1.475.244-4.287-.918-3.598-1.487-5.914-5.14-6.096-5.378-.176-.24-1.454-1.938-1.454-3.695s.909-2.62 1.234-2.98c.297-.328.65-.41.868-.41.219 0 .437.002.628.012.202.01.474-.077.741.566.297.702.998 2.44 1.087 2.617.09.18.15.39.03.63-.12.24-.18.39-.36.6-.18.21-.379.472-.54.633-.18.18-.368.375-.158.735.21.36.933 1.54 2.003 2.494 1.376 1.227 2.535 1.607 2.895 1.787.36.18.57.15.78-.09.21-.24.9-1.05 1.14-1.41.24-.36.48-.3.81-.18.33.12 2.098.99 2.457 1.17.36.18.6.27.688.42.09.15.09.87-.207 1.704z"/></svg>
+</a>
+
+<script src="js/app.js"></script>
+</body>
+</html>
